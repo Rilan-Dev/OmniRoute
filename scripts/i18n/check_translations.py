@@ -16,6 +16,8 @@ import sys
 import argparse
 
 
+import utils.transport
+import utils.session
 def get_namespaces_in_code(src_dir='src'):
     """Find all namespaces used in code via useTranslations()."""
     used_ns = set()
